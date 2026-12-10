@@ -1,0 +1,43 @@
+:root {
+  --teal-primary: #0d9488;
+  --teal-hover: #0f766e;
+  --teal-subtle: #ccfbf1;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1e293b;
+}
+
+.text-teal {
+  color: var(--teal-primary) !important;
+}
+
+.bg-teal-subtle {
+  background-color: var(--teal-subtle) !important;
+}
+
+.btn-teal {
+  background-color: var(--teal-primary);
+  color: #fff;
+  border: none;
+}
+
+.btn-teal:hover {
+  background-color: var(--teal-hover);
+  color: #fff;
+}
+
+.icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visit-card {
+  border-left: 3px solid var(--teal-primary);
+  background-color: #fff;
+}
